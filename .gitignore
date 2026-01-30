@@ -1,0 +1,11 @@
+# Archivos de entorno (SECRETOS)
+.env
+
+# Carpetas de Python (BASURA)
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Carpetas de sistema
+.DS_Store
